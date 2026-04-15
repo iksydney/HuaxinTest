@@ -1,0 +1,14 @@
+<div class="shell">
+  <header class="header">
+    <div class="title">Dashboard</div>
+    <nav class="nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Page 1</a>
+      <a routerLink="/lookup" routerLinkActive="active">Page 2</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <router-outlet />
+  </main>
+</div>
+
